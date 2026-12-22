@@ -4,7 +4,7 @@ A refund can change a week that has already been reported. A missing channel can
 
 **Synthetic demonstration.** The pipeline reduced **1,707 inputs to 1,674 daily records**. Sales reconciled to the CNY across daily and weekly reports. Nine of 18 fictional styles had less than seven days of stock cover.
 
-[Open the local review page](index.html) · [Inspect the Python pipeline](pipeline.py) · [See the audit](sample/audit.json) · [Download the inventory table](sample/inventory.csv)
+[Open the live review page](https://alex-qian-yzb.github.io/Ecommerce-Sales-Automation/) · [Inspect the Python pipeline](pipeline.py) · [See the audit](sample/audit.json) · [Download the inventory table](sample/inventory.csv)
 
 ![Reconciliation review with four weekly totals, exceptions and a low-cover queue.](figures/reconciliation.png)
 
