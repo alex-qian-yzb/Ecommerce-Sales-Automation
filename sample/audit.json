@@ -1,0 +1,18 @@
+{
+  "synthetic": true,
+  "received": 1707,
+  "accepted": 1674,
+  "exceptions": {
+    "duplicates": 12,
+    "invalid_values": 1,
+    "superseded": 18,
+    "unknown_channel": 1,
+    "unknown_style": 1
+  },
+  "sales_cny": 12945799,
+  "daily_difference": 0,
+  "weekly_difference": 0,
+  "units_on_hand": 17135,
+  "inbound": 2835,
+  "below_7_days": 9
+}
